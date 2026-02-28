@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+
+# 环境变量
+.env
+.env.local
+
+# 数据文件（不要提交大型文件）
+*.csv
+*.h5
+*.pkl
+*.pth
+*.ckpt
+
+# 模型文件
+models/
+*.model
+*.weights
+
+# Docker
+*.tar
